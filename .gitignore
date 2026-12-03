@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# SQLite database (rebuilt by 02_sql_queries.ipynb)
+data/credit.db
