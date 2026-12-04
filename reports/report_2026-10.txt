@@ -1,0 +1,15 @@
+Monthly update run on 04 December 2026
+
+Months changed or new since the last update:
+  total: 0
+  manufacturing: 0
+  construction_real_estate: 0
+  trade: 0
+  accommodation_food: 0
+  interest_rate: 0
+  overdue_loans: 0
+  total_loans: 0
+  write_offs: 0
+
+In October 2026 the overdue loan ratio fell by 0.002 percentage points, to 1.86%.
+The change in overdue loans contributed -0.010 points and the change in total loans +0.007 points.
