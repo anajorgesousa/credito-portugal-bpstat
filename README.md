@@ -77,7 +77,7 @@ pytest
 
 ## Status
 
-Work in progress. Next step: a Power BI dashboard built on the CSV files.
+Next step: a Power BI dashboard built on the CSV files.
 
 ## Licence
 
